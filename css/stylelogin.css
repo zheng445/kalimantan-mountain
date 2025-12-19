@@ -1,0 +1,116 @@
+body {
+  font-family: sans-serif;
+  background-image: url("../img/bglogin.jpg"); /* Pastikan path benar */
+  background-size: cover; /* gambar memenuhi latar belakang */
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  height: 100vh; /* Pastikan body mengambil tinggi viewport penuh */
+  display: flex; /* Gunakan flexbox untuk memposisikan container login di tengah */
+  justify-content: center; /* Horisontal tengah */
+  align-items: center; /* Vertikal tengah */
+}
+
+/* CONTAINER LOGIN UTAMA */
+.login-container {
+  width: 350px; /* Lebar yang lebih umum untuk form login */
+  padding: 40px; /* Jarak dalam form */
+  background-color: rgba(
+    255,
+    255,
+    255,
+    0.85
+  ); /* transparansi agar background terlihat */
+  border-radius: 15px; /* Sudut membulat */
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2); /* Tambahkan shadow untuk efek kedalaman */
+}
+
+/* JUDUL FORM */
+.login-container h1 {
+  font-size: 28px; /* Ukuran yang lebih proporsional */
+  color: #333; /* Warna teks yang lebih gelap */
+  margin-bottom: 30px; /* Jarak bawah judul */
+  letter-spacing: 1px; /* Sedikit jarak antar huruf */
+}
+
+/* INPUT FIELD DAN ICON */
+.input-group {
+  position: relative; /*  memposisikan ikon di dalam grup input */
+  margin-bottom: 20px; /* Jarak antar grup input */
+}
+
+.input-group a {
+  color: #0c0c0c; /* Warna ikon */
+  font-style: italic;
+  font-size: 20px;
+  font-weight: bold;
+  text-shadow: #333;
+}
+
+.input-group input {
+  width: calc(100% - 20px); /* Lebar input dikurangi padding */
+  height: 45px; /* Tinggi input */
+  padding: 0 15px; /* Padding kiri dan kanan */
+  padding-right: 40px; /* Ruang untuk ikon */
+  border: 1px solid #b6895b;
+  border-radius: 8px; /* Sedikit lebih kecil dari container */
+  font-size: 16px;
+  box-sizing: border-box; /* Pastikan padding tidak menambah lebar total */
+  outline: none; /* Hilangkan outline saat fokus */
+  transition: border-color 0.3s ease; /* Transisi saat fokus */
+}
+
+.input-group input:focus {
+  border-color: #a06e3d; /* Warna border saat input fokus */
+}
+
+/* CHECKBOX REMEMBER ME */
+.remember-me-container {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start; /* Sejajarkan ke kiri di dalam container login */
+  margin-top: 15px; /* Jarak dari input di atasnya */
+  margin-bottom: 25px; /* Jarak dari tombol login di bawahnya */
+  padding-left: 10%; /* Sesuaikan dengan padding input, atau gunakan lebar tertentu */
+}
+
+.remember-me-container input[type="checkbox"] {
+  width: 18px; /* Ukuran checkbox */
+  height: 18px;
+  margin-right: 8px; /* Jarak antara checkbox dan label */
+  border: 1px solid #b6895b;
+  cursor: pointer; /* Menandakan bisa diklik */
+  vertical-align: middle; /* Membantu menyelaraskan dengan teks */
+}
+
+.remember-me-container label {
+  font-size: 15px;
+  color: #555;
+  cursor: pointer;
+}
+
+/* TOMBOL SUBMIT (LOGIN) */
+.login-button {
+  /* Ubah nama kelas dari .form3 input[type="submit"] */
+  background-color: #b6895b;
+  color: #fff;
+  width: 100%; /* Lebar tombol menyesuaikan container */
+  height: 45px; /* Tinggi tombol */
+  border: none;
+  border-radius: 8px;
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer; /* Menandakan bisa diklik */
+  transition: background-color 0.3s ease, transform 0.2s ease; /* Transisi yang lebih baik */
+}
+
+.login-button:hover {
+  background-color: #a06e3d; /* Warna saat hover */
+  transform: translateY(-2px); /* Sedikit naik saat hover */
+}
+
+.login-button:active {
+  transform: translateY(0); /* Kembali ke posisi semula saat diklik */
+  background-color: #8c5a2c;
+}

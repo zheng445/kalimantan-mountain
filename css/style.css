@@ -1,0 +1,411 @@
+/* afriza */
+
+* {
+  /* Reset CSS */
+  margin: 0; /* Untuk mengatur jarak antar elemen */
+  padding: 0; /* Untuk mengatur jarak antar elemen */
+  box-sizing: border-box; /* Untuk mengatur lebar dan tinggi elemen */
+  outline: none; /* Untuk menghilangkan outline pada elemen */
+  border: none; /* Untuk menghilangkan border pada elemen */
+  transition: 0.2s linear; /* Untuk mengatur transisi pada elemen */
+  text-transform: capitalize; /* Untuk mengubah teks menjadi huruf besar */
+  text-decoration: none; /* Untuk menghilangkan garis bawah pada teks */
+}
+
+html {
+  /* Untuk mengatur ukuran font pada elemen */
+  scroll-behavior: smooth; /* Untuk mengatur efek scroll pada halaman */
+  overflow-x: hidden; /* Untuk menghilangkan scroll horizontal pada halaman */
+  font-size: 62.5%; /* Untuk mengatur ukuran font pada elemen */
+}
+
+body {
+  /* Untuk mengatur tampilan elemen */
+  font-family: "Poppins", sans-serif; /* Untuk mengatur jenis font pada elemen */
+  background-color: black; /* Untuk mengatur warna latar belakang pada elemen */
+  color: #fff; /* Untuk mengatur warna teks pada elemen */
+  background-position: center; /* Untuk mengatur posisi latar belakang pada elemen */
+}
+
+/* Navbar start */
+.navbar {
+  display: flex; /* Untuk mengatur tampilan elemen */
+  justify-content: space-between; /* Untuk mengatur jarak antar elemen */
+  align-items: center;
+  padding: 1rem;
+  background-color: rgba(1, 1, 1, 0.8); /* Warna latar belakang */
+  border-bottom: 1px solid #d3ec43;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 9999; /* Untuk mengatur prioritas tampilan elemen */
+  /* Tambahkan transisi untuk properti background-color dan padding */
+  transition: background-color 0.3s ease-in-out, padding 0.3s ease-in-out;
+}
+
+/* Efek saat scroll (misalnya, background jadi lebih solid) */
+.navbar.scrolled {
+  background-color: rgba(1, 1, 1, 1); /* Lebih solid saat discroll */
+  padding: 0.8rem 7%; /* Sedikit mengecil saat discroll */
+}
+
+.navbar .navbar-logo {
+  /* Untuk mengatur tampilan logo */
+  color: #fff; /* Untuk mengatur warna teks pada elemen */
+  font-size: 2.2rem; /* Untuk mengatur ukuran font pada elemen */
+  font-weight: 700; /* Untuk mengatur ketebalan font pada elemen */
+  font-style: italic; /* Untuk mengatur gaya font pada elemen */
+  transition: color 0.3s ease-in-out, transform 0.3s ease-in-out; /* Transisi untuk warna dan skala saat dihover */
+}
+
+.navbar .navbar-logo span {
+  color: #e7eb26;
+  /* Transisi khusus untuk span jika ingin warna berubah */
+  transition: color 0.3s ease-in-out;
+}
+
+.navbar .navbar-logo:hover {
+  /* Efek hover pada logo */
+  color: #e7eb26; /* Warna berubah saat dihover */
+  transform: scale(1.05); /* Sedikit membesar */
+}
+
+.navbar .navbar-logo:hover span {
+  /* Efek hover pada span */
+  color: #fff; /* Warna span bisa terbalik saat dihover */
+}
+
+.navbar .navbar-nav a {
+  color: #fff;
+  display: inline-block;
+  font-size: 1.9rem;
+  margin: 0 1rem;
+  /* Transisi untuk warna teks dan efek underline */
+  transition: color 0.3s ease-in-out, transform 0.3s ease-in-out; /* Tambahkan transform */
+  position: relative; /* Untuk efek underline */
+}
+
+.navbar .navbar-nav a:hover {
+  color: #e7eb26;
+  transform: translateY(-2px); /* Sedikit naik saat dihover */
+}
+
+/* Efek underline dari kiri ke kanan saat hover */
+.navbar .navbar-nav a::after {
+  content: "";
+  position: absolute;
+  bottom: -5px; /* Jarak dari teks */
+  left: 0;
+  width: 0%; /* Default 0 lebar */
+  height: 1px; /* Tebal underline */
+  background-color: #19f8c6;
+  transition: width 0.3s ease-in-out; /* Transisi untuk lebar underline */
+}
+
+.navbar .navbar-nav a:hover::after {
+  width: 100%; /* Lebar 100% saat dihover */
+}
+/* navbar end */ /* afriza */
+
+/* Hero Section */ /* dwi */
+.hero {
+  /* Untuk mengatur tampilan elemen */
+  min-height: 100vh; /* Untuk mengatur tinggi elemen */
+  display: flex; /* Untuk mengatur tampilan elemen */
+  align-items: center; /* Untuk mengatur posisi elemen secara vertikal */
+  background-image: url("../img/fotoheader.webp.jpg"); /* Untuk mengatur gambar latar belakang */
+  background-repeat: no-repeat; /* Untuk mengatur ulang gambar latar belakang */
+  background-size: cover; /* Untuk mengatur ukuran gambar latar belakang */
+  background-position: center; /* Untuk mengatur posisi gambar latar belakang */
+  position: relative; /* Untuk mengatur posisi elemen */
+}
+
+.hero::after {
+  /* Untuk mengatur tampilan elemen */
+  content: ""; /* Untuk mengatur konten elemen */
+  display: block; /* Untuk mengatur tampilan elemen */
+  position: absolute; /* Untuk mengatur posisi elemen */
+  width: 100%; /* Untuk mengatur lebar elemen */
+  height: 30%; /* Untuk mengatur tinggi elemen */
+  bottom: 0; /* Untuk mengatur posisi elemen */
+  background: linear-gradient(
+    /* Untuk mengatur gradien warna */ 0deg,
+    rgb(230, 230, 250) 8%,
+    /* Warna awal */ rgba(255, 255, 255, 0) 50% /* Warna akhir */
+  );
+}
+
+.hero .content {
+  /* Untuk mengatur tampilan elemen */
+  padding: 1.4rem 7%; /* Untuk mengatur padding elemen */
+  width: 100%; /* Untuk mengatur lebar elemen */
+  text-align: center; /* Untuk mengatur posisi teks */
+  position: absolute; /* Untuk mengatur posisi elemen */
+  top: 70%; /* Untuk mengatur posisi elemen */
+  left: 50%; /* Untuk mengatur posisi elemen */
+  transform: translate(-50%, -50%); /* Untuk mengatur posisi elemen */
+}
+
+.hero .content h1 {
+  font-size: 5rem; /* Untuk mengatur ukuran teks */
+  color: #f1cb21; /* Untuk mengatur warna teks */
+  text-shadow: 1px 1px 3px rgba(54, 54, 189, 0.5); /* Untuk mengatur efek teks */
+  line-height: 1.2; /* Untuk mengatur jarak antar baris teks */
+  font-weight: 700; /* Untuk mengatur ketebalan teks */
+}
+
+.hero .content h1 span {
+  color: rgb(221, 221, 221); /* Untuk mengatur warna teks */
+  text-shadow: 1px 1px 3px rgba(54, 54, 189, 0.5); /* Untuk mengatur efek teks */
+}
+
+.hero .content p h3 {
+  /* Untuk mengatur tampilan elemen */
+  font-size: 2rem; /* Untuk mengatur ukuran teks */
+  margin-top: 1rem; /* Untuk mengatur jarak antar baris teks */
+  line-height: 1.4; /* Untuk mengatur jarak antar baris teks */
+  font-weight: 200; /* Untuk mengatur ketebalan teks */
+  text-shadow: 1px 1px 3px rgba(1, 1, 3, 0.5); /* Untuk mengatur efek teks */
+  mix-blend-mode: difference; /* Untuk mengatur efek teks */
+  display: flex; /* Untuk mengatur tampilan elemen */
+  justify-content: center; /* Untuk mengatur posisi elemen */
+} /* Hero Section */ /* dwi */
+
+/* About manu Section */ /* dyon */
+.menu {
+  /* Untuk mengatur tampilan elemen */
+  padding: 8rem 7% 1.4rem;
+}
+.menu h2 {
+  /* Untuk mengatur tampilan elemen */
+  text-align: center; /* Untuk mengatur posisi teks */
+  font-size: 2.6rem; /* Untuk mengatur ukuran teks */
+  margin-bottom: 5rem; /* Untuk mengatur jarak antar baris teks */
+}
+.menu h2 span {
+  color: #f1cb21; /* Untuk mengatur warna teks */
+}
+
+/* about Menu Section */
+.menu .row {
+  display: flex; /* Untuk mengatur tampilan elemen */
+  flex-wrap: wrap; /* Untuk mengatur tampilan elemen */
+  margin-top: 5rem; /* Untuk mengatur jarak antar baris teks */
+  justify-content: center; /* Untuk mengatur posisi elemen */
+}
+
+.menu h2 {
+  margin-bottom: 1rem; /* Untuk mengatur jarak antar baris teks */
+}
+.menu p {
+  text-align: center; /* Untuk mengatur posisi teks */
+  max-width: 30rem; /* Untuk mengatur lebar elemen */
+  margin: auto; /* Untuk mengatur posisi elemen */
+  font-weight: 100; /* Untuk mengatur ketebalan teks */
+  line-height: 1.6; /* Untuk mengatur jarak antar baris teks */
+}
+
+.menu .row .menu-card .menu-card-title {
+  margin: 1rem auto 0.5rem; /* Untuk mengatur jarak antar baris teks */
+}
+
+/* Styling dasar untuk menu-card dan menu-card-img */
+.menu-card {
+  /* Pastikan overflow disembunyikan untuk efek zoom */
+  overflow: hidden;
+  border-radius: 8px; /* Contoh: untuk sudut membulat */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Contoh: bayangan ringan */
+}
+.menu-card-img {
+  width: 100%;
+  aspect-ratio: 4 / 3; /* Menjaga rasio 4:3 (atau bisa 3/2, tergantung bentuk gambarmu) */
+  object-fit: cover; /* Agar gambar memenuhi area dengan cropping */
+  border: 4px solid #ffffff;
+  border-radius: 8px;
+  transition: transform 0.3s ease-in-out, opacity 0.3s ease-in-out,
+    border-color 0.3s ease-in-out;
+  box-sizing: border-box;
+  display: block;
+}
+
+.menu-card-img:hover {
+  transform: scale(1.05); /* Efek zoom saat dihover */
+  opacity: 0.9; /* Efek transparan saat dihover */
+  border-color: #333; /* Warna border berubah saat dihover */
+}
+
+/* Styling tambahan untuk judul */
+/* akbar */
+.menu-card-title {
+  text-align: center; /* Teks berada di tengah */
+  margin-top: 10px; /* Jarak atas judul */
+  font-size: 1.2em; /* Ukuran teks */
+  font-weight: bold; /* Ketebalan teks */
+  color: #fff9f9;
+}
+
+.menu-card-price {
+  text-align: center; /* Teks berada di tengah */
+  font-size: 0.9em; /* Ukuran teks */
+  color: #fff3f3; /* Warna teks */
+  margin-bottom: 10px; /* Jarak bawah */
+} /* akbar */
+
+/* Styling tambahan untuk deskripsi */
+.row {
+  display: flex; /* Untuk mengatur tampilan elemen */
+  flex-wrap: wrap; /* Untuk mengatur tampilan elemen */
+  gap: 20px; /* Jarak antar kartu */
+  justify-content: center; /* Menengahkan kartu */
+  margin-top: 30px; /* Untuk mengatur jarak antar baris teks */
+}
+
+.menu-card {
+  flex: 0 0 calc(33.333% - 20px); /* Tiga kartu per baris, disesuaikan dengan gap */
+  max-width: calc(33.333% - 20px);
+  /* Tambahkan media queries untuk responsivitas jika belum ada */
+}
+/* akbar */
+.product-stars {
+  display: flex; /* Untuk mengatur tampilan elemen */
+  justify-content: center; /* Untuk mengatur posisi elemen */
+  margin-bottom: 5px; /* Jarak bawah */
+}
+.product-stars .star-full {
+  color: #f1cb21; /* Warna bintang */
+  font-size: 1.2em; /* Ukuran bintang */
+  margin: 1, 5rem; /* Jarak antar bintang */
+  margin-bottom: 5px;
+  fill: #f1cb21;
+} /* akbar */
+/* About menu Section */ /* dyon */
+
+/* --- About Section --- */ /* ardian */
+.about {
+  padding: 8rem 7% 1.4rem; /* Sesuaikan padding sesuai kebutuhan */
+  background-color: #f8f8f8; /* Warna latar belakang terang */
+  text-align: center;
+}
+
+.about h1 {
+  font-size: 3rem; /* Ukuran font judul */
+  color: #333; /* Warna teks gelap */
+  margin-bottom: 1rem;
+}
+
+.about h1 span {
+  color: #f1cb21; /* Warna aksen untuk 'tentang' atau 'kami' */
+}
+
+.about p {
+  font-size: 2.2rem; /* Ukuran font paragraf */
+  color: #666; /* Warna teks abu-abu */
+  line-height: 1.6;
+  max-width: 800px; /* Batasi lebar paragraf untuk keterbacaan */
+  margin: 0 auto 3rem; /* Tengahkan paragraf dan beri margin bawah */
+}
+.about-img {
+  width: 100%; /* Sesuaikan lebar gambar sesuai kebutuhan */
+  max-width: 900px; /* Batasi lebar gambar untuk keterbacaan */
+  height: 400px; /* Sesuaikan tinggi gambar sesuai kebutuhan */
+  margin-bottom: 20px; /* Sesuaikan margin bawah sesuai kebutuhan */
+  border-radius: 10px; /* Sesuaikan border radius sesuai kebutuhan */
+  object-fit: cover; /* Sesuaikan object-fit sesuai kebutuhan */
+} /* ardian */
+
+/* akbar */
+/* Responsif untuk layar lebih kecil */
+@media (max-width: 768px) {
+  .about h1 {
+    font-size: 2.5rem;
+  }
+
+  .about p {
+    font-size: 1rem;
+    padding: 0 5%;
+  }
+}
+
+@media (max-width: 450px) {
+  .about h1 {
+    font-size: 2rem;
+  }
+}
+/* Tablet */
+@media (max-width: 758px) {
+  html {
+    font-size: 62.5%;
+  }
+
+  .navbar .navbar-nav {
+    position: absolute;
+    top: 100%;
+    right: -100%;
+    background-color: #fff;
+    width: 30rem;
+    height: 100vh;
+    transition: 0.3s;
+  }
+
+  .navbar .navbar-nav.active {
+    right: 0;
+  }
+
+  .navbar .navbar-nav a {
+    color: var(--bg);
+    display: block;
+    margin: 1.5rem;
+    padding: 0.5rem;
+    font-size: 2rem;
+  }
+
+  .navbar .navbar-nav a::after {
+    transform-origin: 0 0;
+  }
+
+  .navbar .navbar-nav a:hover::after {
+    transform: scaleX(0.2);
+  }
+
+  .about .row {
+    flex-wrap: wrap;
+  }
+
+  .about .row .about-img img {
+    height: 24rem;
+    object-fit: cover;
+    object-position: center;
+  }
+
+  .about .row .content {
+    padding: 0;
+  }
+
+  .about .row .content h3 {
+    margin-top: 1rem;
+    font-size: 2rem;
+  }
+
+  .about .row .content p {
+    font-size: 1.6rem;
+  }
+
+  .menu p {
+    font-size: 1.2rem;
+  }
+
+  .contact .row {
+    flex-wrap: wrap;
+  }
+
+  .contact .row .map {
+    height: 30rem;
+  }
+
+  .contact .row form {
+    padding-top: 0;
+  }
+}
+/* akbar */
+/* end*/

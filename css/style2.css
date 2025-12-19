@@ -1,0 +1,202 @@
+* {
+  /* Reset CSS */
+  margin: 0; /* Untuk mengatur jarak antar elemen */
+  padding: 0; /* Untuk mengatur jarak antar elemen */
+  box-sizing: border-box; /* Untuk mengatur lebar dan tinggi elemen */
+  outline: none; /* Untuk menghilangkan outline pada elemen */
+  border: none; /* Untuk menghilangkan border pada elemen */
+  transition: 0.2s linear; /* Untuk mengatur transisi pada elemen */
+  text-transform: capitalize; /* Untuk mengubah teks menjadi huruf besar */
+  text-decoration: none; /* Untuk menghilangkan garis bawah pada teks */
+}
+
+html {
+  /* Untuk mengatur ukuran font pada elemen */
+  scroll-behavior: smooth; /* Untuk mengatur efek scroll pada halaman */
+  overflow-x: hidden; /* Untuk menghilangkan scroll horizontal pada halaman */
+  font-size: 62.5%; /* Untuk mengatur ukuran font pada elemen */
+}
+
+body {
+  /* Untuk mengatur tampilan elemen */
+  font-family: "Poppins", sans-serif; /* Untuk mengatur jenis font pada elemen */
+  background-color: black; /* Untuk mengatur warna latar belakang pada elemen */
+  background-position: center; /* Untuk mengatur posisi latar belakang pada elemen */
+}
+
+/* Navbar start */
+.navbar {
+  display: flex; /* Untuk mengatur tampilan elemen */
+  justify-content: space-between; /* Untuk mengatur jarak antar elemen */
+  align-items: center;
+  padding: 1rem;
+  background-color: rgba(1, 1, 1, 0.8); /* Warna latar belakang */
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 9999; /* Untuk mengatur prioritas tampilan elemen */
+  /* Tambahkan transisi untuk properti background-color dan padding */
+  transition: background-color 0.3s ease-in-out, padding 0.3s ease-in-out;
+}
+
+/* Efek saat scroll (misalnya, background jadi lebih solid) */
+.navbar.scrolled {
+  background-color: rgba(1, 1, 1, 1); /* Lebih solid saat discroll */
+  padding: 0.8rem 7%; /* Sedikit mengecil saat discroll */
+}
+.navbar .navbar-logo {
+  /* Untuk mengatur tampilan logo */
+  color: #fff; /* Untuk mengatur warna teks pada elemen */
+  font-size: 2.2rem; /* Untuk mengatur ukuran font pada elemen */
+  font-weight: 700; /* Untuk mengatur ketebalan font pada elemen */
+  font-style: italic; /* Untuk mengatur gaya font pada elemen */
+  transition: color 0.3s ease-in-out, transform 0.3s ease-in-out; /* Transisi untuk warna dan skala saat dihover */
+}
+.navbar .navbar-logo span {
+  color: #e7eb26;
+  /* Transisi khusus untuk span jika ingin warna berubah */
+  transition: color 0.3s ease-in-out;
+}
+
+.navbar .navbar-logo:hover {
+  /* Efek hover pada logo */
+  color: #e7eb26; /* Warna berubah saat dihover */
+  transform: scale(1.05); /* Sedikit membesar */
+}
+
+.navbar .navbar-logo:hover span {
+  /* Efek hover pada span */
+  color: #fff; /* Warna span bisa terbalik saat dihover */
+}
+
+/* About manu Section / / dyon */
+.products {
+  /* Untuk mengatur tampilan elemen */
+  min-height: 100vh; /* Untuk mengatur tinggi elemen */
+  display: flex; /* Untuk mengatur tampilan elemen */
+  align-items: center; /* Untuk mengatur posisi elemen secara vertikal */
+  background-image: url("../img2/bukitrayakalimantan.jpg"); /* Untuk mengatur gambar latar belakang */
+  background-repeat: no-repeat; /* Untuk mengatur ulang gambar latar belakang */
+  background-size: cover; /* Untuk mengatur ukuran gambar latar belakang */
+  background-position: center; /* Untuk mengatur posisi gambar latar belakang */
+  position: relative; /* Untuk mengatur posisi elemen */
+}
+
+.products::after {
+  /* Untuk mengatur tampilan elemen */
+  content: ""; /* Untuk mengatur konten elemen */
+  display: block; /* Untuk mengatur tampilan elemen */
+  position: absolute; /* Untuk mengatur posisi elemen */
+  width: 100%; /* Untuk mengatur lebar elemen */
+  height: 30%; /* Untuk mengatur tinggi elemen */
+  bottom: 0; /* Untuk mengatur posisi elemen */
+  background: linear-gradient(
+    /* Untuk mengatur gradien warna */ 0deg,
+    rgb(0, 0, 0) 8%,
+    /* Warna awal */ rgba(255, 255, 255, 0) 50% /* Warna akhir */
+  );
+}
+
+/* about Menu Section */
+.row {
+  display: flex; /* Untuk mengatur tampilan elemen */
+  flex-wrap: wrap; /* Untuk mengatur tampilan elemen */
+  margin-top: 5rem; /* Untuk mengatur jarak antar baris teks */
+  justify-content: center; /* Untuk mengatur posisi elemen */
+}
+
+/* Products Section start / / akbar */
+.products .row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 2rem;
+}
+
+.product-card .product-image {
+  width: 250px;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.product-card .product-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Gambar crop agar proporsional */
+  border-radius: 12px;
+  transition: transform 0.3s ease-in-out;
+}
+
+.product-card .product-image img:hover {
+  transform: scale(1.05); /* Efek hover zoom */
+}
+
+.products .product-content h3 {
+  width: 100%; /* Untuk mengatur lebar elemen */
+  text-align: center; /* Untuk mengatur posisi teks */
+  font-size: 6rem; /* Untuk mengatur ukuran font pada elemen */
+  margin-top: 1rem; /* Untuk mengatur jarak antar elemen */
+  color: rgba(255, 255, 255, 0.808); /* Untuk mengatur warna teks pada elemen */
+  font-style: italic; /* Untuk mengatur gaya font pada elemen */
+  text-shadow: 5px 5px 5px rgba(0, 0, 0, 0.7);
+  font-weight: 800; /* Untuk mengatur ketebalan font pada elemen */
+  position: absolute; /* Untuk mengatur posisi elemen */
+  top: 70%; /* Untuk mengatur posisi elemen */
+  left: 50%; /* Untuk mengatur posisi elemen */
+  transform: translate(-50%, -50%); /* Untuk mengatur posisi elemen */
+}
+
+.deskripsi-gunung {
+  background-color: #7c6e6e;
+  padding: 2.5rem 3rem;
+  margin: 3rem auto;
+  border-radius: 12px;
+  max-width: 1000px;
+  width: 90%;
+  font-size: 1.4rem;
+  line-height: 1.8;
+  color: #f1f1f1;
+  text-align: justify;
+  text-justify: auto;
+  box-shadow: 0 4px 15px rgba(0, 255, 200, 0.08);
+}
+
+.deskripsi-gunung img {
+  margin: 0 auto;
+  float: right; /* Atau float: right; */
+  width: 300px; /* Sesuaikan ukuran gambar */
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 255, 200, 0.08);
+  margin-left: 2rem;
+}
+
+.deskripsi-gunung p {
+  margin: 1rem 0;
+  text-align: inherit;
+}
+
+.lokasi-gunung {
+  text-align: center;
+  margin: 2rem auto 4rem;
+}
+
+.lokasi-gunung p {
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+  color: #eee;
+}
+
+.lokasi-gunung iframe {
+  width: 100%;
+  max-width: 800px;
+  height: 350px;
+  border: 2px solid #19f8c6;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+/* end*/
